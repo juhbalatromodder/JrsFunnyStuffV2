@@ -1,0 +1,19 @@
+{
+  "id": "JFS2",
+  "name": "Jr's Funny Stuff 2",
+  "display_name": "JFS2",
+  "author": [
+    "JrTheSilly"
+  ],
+  "description": "Rework of my original mod, Jr's Funny Stuff.",
+  "prefix": "jfs2",
+  "main_file": "core.lua",
+  "priority": -1,
+  "badge_colour": "4A412A",
+  "badge_text_colour": "FFFFFF",
+  "version": "0.0.1",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-1221a)",
+    "Lovely (>=0.8)",
+  ]
+}
