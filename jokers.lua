@@ -1435,7 +1435,7 @@ local a90_draw_ref = love.draw
 function love.draw(...) if a90_draw_ref then a90_draw_ref(...) end; a90_draw() end
 
 SMODS.Joker({
-    key = "a90", atlas = "placeholder", pos = { x = 0, y = 0 },
+    key = "a90", atlas = ATLAS, pos = { x = 0, y = 3 },
     rarity = 2, cost = 7, blueprint_compat = true, eternal_compat = true,
     unlocked = true, discovered = true,
     config = { extra = { chips = 90 } },
@@ -1570,8 +1570,8 @@ end
 
 SMODS.Joker({
     key = "stef",
-    atlas = "placeholder",
-    pos = { x = 0, y = 0 },
+    atlas = ATLAS,
+    pos = { x = 1, y = 3 },
     rarity = 1,
     cost = 3,
     blueprint_compat = true,
@@ -1707,8 +1707,8 @@ end
 
 SMODS.Joker({
     key = "xfuture",
-    atlas = "placeholder",
-    pos = { x = 0, y = 0 },
+    atlas = ATLAS,
+    pos = { x = 2, y = 3 },
     rarity = 2,
     cost = 8,
     blueprint_compat = false,
@@ -1794,8 +1794,8 @@ end
 
 SMODS.Joker({
     key = "shemmie",
-    atlas = "placeholder",
-    pos = { x = 0, y = 0 },
+    atlas = ATLAS,
+    pos = { x = 3, y = 3 },
     rarity = 1,
     cost = 3,
     blueprint_compat = true,
@@ -2019,8 +2019,8 @@ end
 
 SMODS.Joker({
     key = "dtrp",
-    atlas = "placeholder",
-    pos = { x = 0, y = 0 },
+    atlas = ATLAS,
+    pos = { x = 4, y = 3 },
     rarity = 2,
     cost = 6,
     blueprint_compat = false,
